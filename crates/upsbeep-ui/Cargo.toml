@@ -9,6 +9,6 @@ publish.workspace = true
 description = "Calibration and settings window for upsbeep"
 
 [dependencies]
-eframe = "0.37.0"
+eframe = "0.38.0"
 upsbeep-audio = { version = "0.1.0", path = "../upsbeep-audio" }
 upsbeep-core = { version = "0.1.0", path = "../upsbeep-core" }
